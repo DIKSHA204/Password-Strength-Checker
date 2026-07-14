@@ -32,9 +32,8 @@ This project is a Password Strength Checker built using HTML, CSS, and JavaScrip
 
 Paste your GitHub Pages link here.
 
-Example:
+Example:https://diksha204.github.io/Password-Strength-Checker/
 
-https://YOUR-USERNAME.github.io/Password-Strength-Checker/
 
 ## 📂 GitHub Repository
 
