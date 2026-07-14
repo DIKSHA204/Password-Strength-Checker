@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #eef2ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 450px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, .2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.passwordBox {
+    display: flex;
+    gap: 10px;
+}
+
+.passwordBox input {
+    flex: 1;
+    padding: 12px;
+    font-size: 18px;
+    border: 2px solid #bbb;
+    border-radius: 8px;
+    outline: none;
+}
+
+.passwordBox input:focus {
+    border-color: #4CAF50;
+}
+
+#eyeBtn {
+    width: 55px;
+    font-size: 22px;
+    border: none;
+    border-radius: 8px;
+    background: #2196F3;
+    color: white;
+    cursor: pointer;
+}
+
+#eyeBtn:hover {
+    background: #1976D2;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.buttons button {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background: #2e7d32;
+}
+
+.progress {
+    width: 100%;
+    height: 20px;
+    background: #ddd;
+    border-radius: 20px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+#bar {
+    width: 0%;
+    height: 100%;
+    background: red;
+    transition: .5s;
+}
+
+#strength {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#score {
+    margin-top: 10px;
+    text-align: center;
+}
+
+#crackTime {
+    margin-top: 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #444;
+}
+
+.rules {
+    margin-top: 20px;
+}
+
+.rules p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+#warning {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    color: red;
+}
+
+@media(max-width:500px) {
+    .container {
+        width: 95%;
+    }
+    .buttons {
+        flex-direction: column;
+    }
+    .passwordBox {
+        flex-direction: column;
+    }
+    #eyeBtn {
+        width: 100%;
+    }
+}

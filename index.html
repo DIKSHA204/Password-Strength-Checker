@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Strength Checker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Password Strength Checker 🔐</h1>
+
+        <div class="passwordBox">
+
+            <input type="password" id="password" placeholder="Enter Password">
+
+            <button id="eyeBtn">👁️</button>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="generateBtn">
+Generate Password
+</button>
+
+            <button id="copyBtn">
+Copy Password
+</button>
+
+        </div>
+
+        <div class="progress">
+
+            <div id="bar"></div>
+
+        </div>
+
+        <h2 id="strength">
+
+            Strength : Weak
+
+        </h2>
+
+        <h3 id="score">
+
+            Score : 0 / 100
+
+        </h3>
+
+        <p id="crackTime">
+
+            Estimated Crack Time : Instantly
+
+        </p>
+
+        <div class="rules">
+
+            <p id="length">
+                ❌ Minimum 8 Characters
+            </p>
+
+            <p id="upper">
+                ❌ One Uppercase Letter
+            </p>
+
+            <p id="lower">
+                ❌ One Lowercase Letter
+            </p>
+
+            <p id="number">
+                ❌ One Number
+            </p>
+
+            <p id="special">
+                ❌ One Special Character
+            </p>
+
+        </div>
+
+        <div id="warning">
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
