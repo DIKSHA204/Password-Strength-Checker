@@ -41,7 +41,7 @@ Paste your repository link here.
 
 Example:
 
-https://github.com/YOUR-USERNAME/Password-Strength-Checker
+https://diksha204.github.io/Password-Strength-Checker/
 
 ## 👩‍💻 Developer
 
